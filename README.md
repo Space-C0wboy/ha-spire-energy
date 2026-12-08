@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This project is archived and no longer works.** In December 2026 Spire made 2-step verification mandatory on My Account, and the verification step now requires a reCAPTCHA token that only a real browser can produce. An integration can no longer log in on its own, so I have stopped maintaining this one.
+>
+> If you still want gas data in Home Assistant, a local meter reader (an RTL-SDR running rtl_433) can read most gas meters directly, and you can set your cost as a price in the Energy dashboard. Thanks to everyone who used it!
+
 > ⚠️ **Personal project — not a professional developer.** These integrations were built for personal use via AI-assisted "vibe coding" (Claude). They work for my setup but may have rough edges. Use at your own risk, PRs welcome, and please be kind in issues.
 
 # Spire Energy — Home Assistant Integration
